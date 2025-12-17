@@ -6,6 +6,8 @@ import json
 import sys
 from langchain_script.evaluator import SalesCallEvaluator
 
+import utils.transport
+import utils.session
 # Load environment variables from .env file
 load_dotenv()
 

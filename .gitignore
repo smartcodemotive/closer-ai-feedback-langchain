@@ -4,7 +4,6 @@ __pycache__/
 *.pyo
 *.pyd
 *.env
-.env
 *.sqlite3
 
 # Environments
@@ -13,7 +12,6 @@ venv/
 env/
 
 # VSCode & IDEs
-.vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
@@ -54,3 +52,4 @@ openai_config.json
 node_modules/
 dist/
 build/
+config.bat
